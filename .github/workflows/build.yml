@@ -18,12 +18,17 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v3
+      - name: Install Gradle 8.7
+        working-directory: healing-herb-mod/fabric-mod
+        run: |
+          curl -sSL https://services.gradle.org/distributions/gradle-8.7-bin.zip -o gradle.zip
+          unzip -q gradle.zip
+          mv gradle-8.7 gradle-dist
+          echo "$PWD/gradle-dist/bin" >> "$GITHUB_PATH"
 
       - name: Build Fabric mod
         working-directory: healing-herb-mod/fabric-mod
-        run: gradle build --no-daemon --info
+        run: gradle build --no-daemon --console=plain
 
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
