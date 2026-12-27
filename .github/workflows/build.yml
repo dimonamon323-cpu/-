@@ -1,0 +1,33 @@
+name: Build Healing Herb Fabric Mod
+
+on:
+  push:
+    branches: ["arena/22b30a89-repo"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v3
+
+      - name: Build Fabric mod
+        working-directory: healing-herb-mod/fabric-mod
+        run: gradle build --no-daemon --info
+
+      - name: Upload mod jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: healing-herb-mod-jar
+          path: healing-herb-mod/fabric-mod/build/libs/*.jar
+          if-no-files-found: error

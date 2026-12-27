@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "healingherb:healing_herb"
+    },
+    "title": {
+      "translate": "advancement.healingherb.root.title"
+    },
+    "description": {
+      "translate": "advancement.healingherb.root.description"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_herb": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "healingherb:healing_herb"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_herb"
+    ]
+  ]
+}

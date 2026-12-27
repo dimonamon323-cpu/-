@@ -1,0 +1,8 @@
+{
+  "item.healingherb.healing_herb": "🌿 Лечебная трава",
+  "item.healingherb.healing_seeds": "Семена лечебной травы",
+  "block.healingherb.healing_plant": "Растение лечебной травы",
+  "itemGroup.healingherb": "Лечебная трава",
+  "advancement.healingherb.root.title": "Лечебная трава",
+  "advancement.healingherb.root.description": "Получи вымышленную лечебную траву: регенерация + психоделический эффект"
+}

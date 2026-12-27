@@ -1,0 +1,2 @@
+give @s minecraft:golden_carrot{CustomModelData:1,display:{Name:'{"text":"🌿 Лечебная трава","color":"green","italic":false}',Lore:['{"text":"Вымышленное игровое растение","color":"gray","italic":false}','{"text":"Регенерация + психоделический эффект","color":"aqua","italic":false}','{"text":"ПКМ — съесть","color":"yellow","italic":false}']},Enchantments:[{id:"minecraft:unbreaking",lvl:1}]} 1
+tellraw @s {"text":"[Healing Herb] Трава получена! ПКМ — съесть.","color":"green"}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "healingherb",
+  "version": "${version}",
+  "name": "Healing Herb",
+  "description": "Fictional in-game healing herb: regeneration + psychedelic visual effects. Game item only.",
+  "authors": ["Healing Herb Mod"],
+  "license": "CC0-1.0",
+  "icon": "assets/healingherb/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.healingherb.HealingHerbMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=17"
+  }
+}

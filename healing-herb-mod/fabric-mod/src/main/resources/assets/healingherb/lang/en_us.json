@@ -1,0 +1,8 @@
+{
+  "item.healingherb.healing_herb": "Healing Herb",
+  "item.healingherb.healing_seeds": "Healing Herb Seeds",
+  "block.healingherb.healing_plant": "Healing Plant",
+  "itemGroup.healingherb": "Healing Herb",
+  "advancement.healingherb.root.title": "Healing Herb",
+  "advancement.healingherb.root.description": "Get the fictional healing herb: regeneration + psychedelic effect"
+}
